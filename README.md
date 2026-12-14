@@ -50,8 +50,8 @@ Follow the steps in the [Upgrade Guide](https://github.com/pboivin/filament-peek
 
 | Peek | Status | Filament | PHP |
 |------|----------|-----|--------|
-| [4.x](https://github.com/pboivin/filament-peek/tree/4.x) | Current version | ^5.0 | ^8.2 |
-| [3.x](https://github.com/pboivin/filament-peek/tree/3.x) | Current version | ^4.0 | ^8.2 |
+| [4.x](https://github.com/pboivin/filament-peek/tree/4.x) | Supported | ^5.0 | ^8.2 |
+| [3.x](https://github.com/pboivin/filament-peek/tree/3.x) | Bugfixes only | ^4.0 | ^8.2 |
 | [2.x](https://github.com/pboivin/filament-peek/tree/2.x) | Bugfixes only | ^3.0 | ^8.1 |
 | [1.x](https://github.com/pboivin/filament-peek/tree/1.x) | Unsupported | ^2.0 | ^8.0 |
 
