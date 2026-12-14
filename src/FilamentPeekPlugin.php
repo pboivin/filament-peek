@@ -16,7 +16,7 @@ class FilamentPeekPlugin implements Plugin
 
     const ID = 'filament-peek';
 
-    const VERSION = '4.1.2';
+    const VERSION = '4.1.3';
 
     protected bool $shouldLoadPluginScripts = true;
 

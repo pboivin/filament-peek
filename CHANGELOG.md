@@ -3,6 +3,14 @@
 All notable changes to `filament-peek` will be documented in this file.
 
 
+## 4.1.3 - 2026-12-14
+
+* enh: Add Bengali (bn) translation by @rabbybubun
+* chore: Update workflows
+* chore: bump dependabot/fetch-metadata from 2.5.0 to 3.0.0
+* chore: bump actions/checkout from 6 to 7
+
+
 ## 4.1.2 - 2026-03-26
 
 * enh: Add withSerializableClasses config
